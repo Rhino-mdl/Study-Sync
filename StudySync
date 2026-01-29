@@ -1,0 +1,29 @@
+student-scheduler/
+│── index.html
+│── style.css
+│── app.js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scholar Time Scheduler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>📚 Scholar Time Scheduler</h1>
+
+    <form id="taskForm">
+      <input type="text" id="task" placeholder="Task name" required>
+      <input type="date" id="date" required>
+      <input type="time" id="time" required>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
